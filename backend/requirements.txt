@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pypdf
+httpx
+numpy
+
+# Testing
+pytest
+pytest-asyncio  # async test support
