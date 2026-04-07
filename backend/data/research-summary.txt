@@ -1,0 +1,35 @@
+Research Summary: Effects of Sleep on Cognitive Performance
+
+Overview
+This document summarises findings from a longitudinal study examining the relationship
+between sleep duration and cognitive performance in adults aged 25-55.
+
+Key Findings
+
+Participants who slept fewer than 6 hours per night showed a 23% reduction in
+working memory capacity compared to those sleeping 7-9 hours. Reaction times were
+also significantly impaired, averaging 340ms versus 210ms in the well-rested group.
+
+The study found that a single night of sleep deprivation (defined as fewer than 4 hours)
+produced cognitive deficits equivalent to a blood alcohol concentration of 0.08%,
+the legal driving limit in most jurisdictions.
+
+Interestingly, participants were poor judges of their own impairment. Those in the
+sleep-deprived group consistently rated their own performance as adequate, even as
+objective measures declined.
+
+Napping was found to partially offset the effects of sleep debt. A 20-minute nap
+taken in the early afternoon restored alertness scores by approximately 40% in
+subjects who had slept less than 6 hours the previous night.
+
+Recommendations
+
+The authors recommend that organisations consider flexible start times to accommodate
+natural variation in circadian rhythms. Evening-type individuals (so-called "night owls")
+showed the largest performance gaps when required to begin work before 8am.
+
+Conclusion
+
+Sleep is a primary driver of cognitive performance. Organisations and individuals
+that treat sleep as a productivity tool rather than a biological necessity see
+measurable improvements in output quality and error rates.

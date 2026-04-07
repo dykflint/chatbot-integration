@@ -1,0 +1,37 @@
+{
+  "demo-user": {
+    "id": "demo-user",
+    "name": "Alex Johnson",
+    "manager": "Sarah Chen",
+    "department": "Engineering",
+    "level": 3,
+    "vacation_days_total": 20,
+    "vacation_days_used": 8,
+    "vacation_days_remaining": 12,
+    "team": ["demo-user", "maria-garcia", "james-obi", "priya-nair"]
+  },
+  "maria-garcia": {
+    "id": "maria-garcia",
+    "name": "Maria Garcia",
+    "manager": "Sarah Chen",
+    "department": "Engineering",
+    "level": 3,
+    "role": "Backend Engineer"
+  },
+  "james-obi": {
+    "id": "james-obi",
+    "name": "James Obi",
+    "manager": "Sarah Chen",
+    "department": "Engineering",
+    "level": 2,
+    "role": "Junior Engineer"
+  },
+  "priya-nair": {
+    "id": "priya-nair",
+    "name": "Priya Nair",
+    "manager": "Sarah Chen",
+    "department": "Engineering",
+    "level": 4,
+    "role": "Senior Engineer"
+  }
+}
