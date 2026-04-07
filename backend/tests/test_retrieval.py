@@ -68,13 +68,16 @@ class TestVectorIndex:
 class TestEmbedder:
     @pytest.mark.asyncio
     async def test_returns_vector(self):
+        from unittest.mock import MagicMock
         fake_vector = [0.1, 0.2, 0.3]
 
-        with patch("src.retrieval.embedder.httpx.AsyncClient") as MockClient:
-            mock_response = AsyncMock()
-            mock_response.json.return_value = {"embeddings": [fake_vector]}
-            mock_response.raise_for_status = AsyncMock()
+        # response.json() and raise_for_status() are sync — use MagicMock.
+        # Only client.post() needs to be awaitable.
+        mock_response = MagicMock()
+        mock_response.json.return_value = {"embeddings": [fake_vector]}
+        mock_response.raise_for_status.return_value = None
 
+        with patch("src.retrieval.embedder.httpx.AsyncClient") as MockClient:
             MockClient.return_value.__aenter__ = AsyncMock(return_value=MockClient.return_value)
             MockClient.return_value.__aexit__ = AsyncMock(return_value=False)
             MockClient.return_value.post = AsyncMock(return_value=mock_response)
